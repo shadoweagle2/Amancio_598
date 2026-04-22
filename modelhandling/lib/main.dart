@@ -1,7 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'package:modelhandling/screen/product_screen.dart';
-import 'package:modelhandling/screen/student_screen.dart';
+import 'package:modelhandling/screen/chat_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 
@@ -12,7 +11,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Supabase.initialize(
-    url: "https://gxmpdhyqrpnobdvbevvd.supabase.co",
+    url: "https://gxmpdhyqrpnobdvbevvd.supabase.co/",
     anonKey:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd4bXBkaHlxcnBub2JkdmJldnZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI1NzYzODAsImV4cCI6MjA4ODE1MjM4MH0.XVyPkISKEQZCwUBLqLHSQi2OZ2c1eox5Fqj770ELDwg",
   );
 
@@ -44,7 +43,7 @@ class MyApp extends StatelessWidget {
 
       ),
 
-      home: const StudentPage(),
+      home: const ChatPage(username: "Amancio",),
 
     );
 
